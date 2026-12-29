@@ -1,0 +1,59 @@
+MANDATORY JAVA RUNTIME DOWNLOAD SOURCE INTEGRATION
+
+Use the following website as the primary Java runtime download source:
+
+https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases
+
+Repository:
+https://github.com/AngelAuraMC/angelauramc-openjdk-build
+
+Releases:
+https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases
+
+IMPORTANT: I specifically want GOPAL GAME'S to automatically download and install Java runtime packages directly from this source.
+
+Do not simply open this website in a WebView or redirect users to a browser.
+
+Implement actual programmatic runtime downloading inside GOPAL GAME'S.
+
+Download implementation
+
+1. Connect to the GitHub Releases API for the repository.
+2. Retrieve the actual available release tags and assets.
+3. Identify Java runtime versions.
+4. Identify compatible Android architecture packages.
+5. Match ARM64 devices with aarch64 runtime packages.
+6. Match ARM32 devices with arm runtime packages.
+7. Verify that each asset is a genuine Android-compatible runtime.
+8. Obtain the actual browser_download_url from the release asset metadata.
+9. Download the selected runtime directly inside the application.
+10. Verify file integrity using a trusted checksum when provided.
+11. Extract and install the runtime into persistent application-private storage.
+12. Register the runtime in the launcher.
+13. Automatically configure the Minecraft launch engine.
+
+Do not assume that every Java version or architecture exists in the repository.
+
+Do not construct download URLs from guessed filenames.
+
+Always discover the actual release assets dynamically.
+
+If a runtime is unavailable, show a clear error and do not install an incompatible package.
+
+Runtime behavior
+
+- Download only missing runtimes.
+- Reuse already installed and verified runtimes.
+- Support retry after network failures.
+- Show real download progress.
+- Allow users to install all compatible available runtimes.
+- Preserve installed runtimes across application restarts.
+- Never require manual browser downloads or manual JRE uploads for supported runtime packages.
+
+IMPORTANT FINAL REQUIREMENT
+
+The GitHub Releases repository above must be the primary automatic runtime source.
+
+The user must be able to open GOPAL GAME'S, tap Automatic Java Setup, and have the launcher retrieve, download, verify, extract, install and configure compatible runtimes without manually visiting the website.
+
+Implement actual working code and test it. Do not create a decorative download button.

@@ -1,0 +1,6 @@
+{
+  "name": "GOPAL GAME'S",
+  "description": "High-performance Android Minecraft Java Edition launcher featuring 4GB RAM optimization, real Mojang version management, Modrinth mod browser, server list ping, and custom touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

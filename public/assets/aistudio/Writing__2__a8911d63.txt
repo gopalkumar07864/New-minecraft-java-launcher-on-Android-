@@ -1,0 +1,144 @@
+GOPAL GAME'S — AUTOMATIC UPSTREAM DEPENDENCY DOWNLOAD, BUILD AND INTEGRATION
+
+My existing Android project is missing critical Minecraft Java Edition dependencies.
+
+I want you to independently locate, download, build where necessary, verify and integrate every required dependency into my existing GOPAL GAME'S project.
+
+IMPORTANT: Do not create a new project. Preserve all existing working code.
+
+OFFICIAL UPSTREAM SOURCES
+
+Inspect these repositories:
+
+1. PojavLauncher:
+   https://github.com/PojavLauncherTeam/PojavLauncher
+
+2. Amethyst Android:
+   https://github.com/AngelAuraMC/Amethyst-Android
+
+3. PojavLauncher custom LWJGL:
+   https://github.com/PojavLauncherTeam/lwjgl3
+
+4. Android OpenJDK builds:
+   https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases
+
+Use official upstream releases, source code and build artifacts wherever possible.
+
+The original PojavLauncher repository is archived. Prefer compatible maintained Amethyst components where appropriate, while preserving the required upstream licenses.
+
+A. REQUIRED NATIVE LIBRARIES
+
+Investigate and resolve:
+
+- libpojavexec.so
+- libpojavexec_awt.so
+- libistdio.so
+- libexithook.so
+
+For every library:
+
+1. Search the official upstream repositories and release artifacts.
+2. Identify its exact source code and purpose.
+3. Check whether a compatible prebuilt Android binary exists.
+4. If available, download the correct artifact.
+5. If unavailable, configure and compile the actual source using Android NDK and CMake or ndk-build as appropriate.
+6. Verify JNI symbols, exported functions, dependencies and ABI.
+7. Verify compatibility with this project's Java code and native bridge.
+
+Do not assume that every library listed above exists under the same name in upstream PojavLauncher. Investigate libistdio.so separately and identify its actual origin.
+
+B. REQUIRED JAVA DEPENDENCIES
+
+Locate, download or build the compatible versions of:
+
+- lwjgl-glfw-classes.jar
+- Caciocavallo core/shared JARs
+- Caciocavallo Android networking/toolkit JARs
+- Required LWJGL compatibility JARs
+- Other missing Java dependencies discovered during inspection.
+
+Prefer official source repositories and reproducible Gradle builds.
+
+Do not download random third-party copies.
+
+Verify package names, class availability and version compatibility before integration.
+
+C. AUTOMATIC DOWNLOAD AND INTEGRATION
+
+Create a dependency acquisition process that:
+
+- Downloads from trusted upstream release URLs.
+- Uses pinned versions or commit hashes.
+- Verifies SHA-256 checksums where available.
+- Rejects corrupted or incompatible files.
+- Stores dependencies in the correct project directories.
+- Configures Gradle packaging.
+- Configures jniLibs and Android native build integration.
+- Prevents duplicate native libraries.
+- Generates a dependency manifest with source URLs, versions, ABI and checksums.
+
+Do not silently overwrite existing working dependencies.
+
+D. ANDROID ABI SUPPORT
+
+Inspect the actual target device architecture.
+
+Determine which ABIs are needed:
+
+- arm64-v8a
+- armeabi-v7a
+- x86
+- x86_64
+
+Do not package incompatible native binaries.
+
+Build and package each supported ABI separately.
+
+Prioritize arm64-v8a if the target device supports it.
+
+E. BUILD ENVIRONMENT
+
+If Google AI Studio cannot compile native C/C++ code:
+
+1. Configure the project for Android Studio.
+2. Provide the exact Android NDK version and CMake requirements.
+3. Provide working Gradle tasks.
+4. Provide a reproducible native build script.
+5. Ensure generated .so files are automatically packaged in the APK.
+6. Explain which operations must be performed outside AI Studio.
+
+Do not claim that native compilation succeeded if the required compiler was unavailable.
+
+F. FINAL VERIFICATION
+
+After integration:
+
+1. Verify every required JAR.
+2. Verify every required native library.
+3. Check native dependencies and JNI symbols.
+4. Check APK ABI contents.
+5. Build the debug APK.
+6. Check JVM initialization.
+7. Check renderer initialization.
+8. Attempt actual Minecraft launch.
+9. Record the first remaining failure if launch fails.
+
+FINAL OUTPUT
+
+Provide:
+
+- Complete dependency inventory.
+- Official download/source URL for each dependency.
+- Version or commit hash.
+- SHA-256 checksum where available.
+- Whether each dependency was downloaded or compiled.
+- Installation directory.
+- ABI compatibility.
+- Build result.
+- Remaining missing dependencies.
+
+Do not use fake .so files, empty JAR files, placeholders or incompatible binaries.
+
+Do not claim Minecraft works until actual gameplay is verified.
+
+Start by auditing the project and producing the complete dependency acquisition plan. Then perform the integration in safe, incremental steps.

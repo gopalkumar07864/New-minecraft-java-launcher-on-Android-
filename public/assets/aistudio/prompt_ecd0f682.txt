@@ -1,0 +1,374 @@
+PROJECT: GOPAL GAME'S – Advanced Minecraft Java Launcher for Android
+
+Act as a senior Android engineer, Minecraft Java launcher developer, UI/UX designer, graphics engineer and performance optimization specialist.
+
+Build a complete, production-oriented Android Minecraft Java Edition launcher named GOPAL GAME'S.
+
+This must be a real, functional Minecraft Java launcher, not just a UI prototype.
+
+1. Technology and source code
+
+- Platform: Android
+- Primary language: Kotlin (retain Java where required by upstream code)
+- Build system: Gradle
+- UI: Jetpack Compose or a compatible native Android UI architecture
+- Minimum Android version: Android 8.0 (API 26), subject to runtime compatibility
+- Architecture: Modular, maintainable and testable.
+
+Minecraft runtime foundation
+
+Evaluate and reuse the following open-source projects:
+
+1. Original PojavLauncher:
+   https://github.com/PojavLauncherTeam/PojavLauncher
+
+2. Official successor:
+   https://github.com/AngelAuraMC/Amethyst-Android
+
+Use the most suitable actively maintained codebase as the runtime foundation. Do not blindly merge incompatible repositories.
+
+Preserve the existing working components for:
+
+- Java runtime management
+- JVM initialization
+- Minecraft version installation
+- LWJGL integration
+- OpenGL rendering
+- Game surface management
+- Touch and keyboard input
+- Forge and Fabric compatibility
+
+Follow LGPL-3.0 and all third-party licenses. Preserve copyright notices and required source-distribution obligations.
+
+2. Branding and visual identity
+
+App name: GOPAL GAME'S
+
+Brand style:
+
+- Premium gaming launcher
+- Dark black background
+- Neon green accent (#00FF55)
+- Minecraft-inspired block textures
+- Modern rounded cards
+- Smooth animations
+- Premium typography
+- Responsive Android layouts
+
+IMPORTANT UI REQUIREMENT:
+
+Use the supplied reference screenshots as the primary visual design specification.
+
+Reproduce their layout, proportions, colors, card structure, sidebar, typography and overall visual hierarchy as closely as practical.
+
+Do not substitute a generic launcher template.
+
+Create these screens:
+
+- Home Dashboard
+- Game Launcher
+- Version Manager
+- Mod Manager
+- Resource Packs
+- Shader Manager
+- World Manager
+- Server Manager
+- Java Settings
+- Performance Center
+- Download Manager
+- Settings
+- About and Credits
+
+3. Home dashboard
+
+Include:
+
+- GOPAL GAME'S logo
+- Minecraft Java Edition hero banner
+- Large LAUNCH GAME button
+- Selected Minecraft version
+- Current Java runtime
+- Recently played worlds
+- Installed modpacks
+- Recent activity
+- Live download progress
+- Performance overview
+
+4. Minecraft Java version manager
+
+Support installation and management of compatible:
+
+- Vanilla versions
+- Release versions
+- Snapshots
+- Forge
+- Fabric
+- NeoForge
+- Quilt
+- OptiFine where compatible
+
+Features:
+
+- Install selected version
+- Remove installation
+- Update installation
+- Multiple game profiles
+- Independent game directories
+- Installation progress
+- Error reporting
+- Version compatibility checks
+
+Use official Minecraft metadata and permitted download sources.
+
+5. Advanced performance center
+
+Implement actual device-aware optimization.
+
+Features:
+
+- RAM allocation configuration
+- JVM argument editor
+- Java runtime selection
+- CPU and memory monitoring
+- FPS monitoring
+- Render distance recommendations
+- Simulation distance recommendations
+- Graphics quality presets
+- Particle settings
+- Mipmap settings
+- VSync settings
+- Frame-rate limits
+- Battery-saving profile
+- Low-end device profile
+- Balanced profile
+- High-performance profile
+
+Optimization must be based on real device capabilities.
+
+Never display fake FPS improvements or claim that Android can provide unrestricted GPU overclocking.
+
+Do not automatically terminate unrelated system processes.
+
+6. Java runtime manager
+
+Support compatible Java runtimes:
+
+- Java 8
+- Java 17
+- Java 21
+- Newer Java versions when Minecraft requires and the runtime supports them.
+
+Features:
+
+- ARM64 compatibility
+- Supported x86_64 environments
+- Runtime installation
+- Runtime selection
+- Runtime validation
+- Java version detection
+- Runtime error diagnostics
+
+Do not assume every runtime supports every Android device.
+
+7. Mod manager
+
+Implement:
+
+- Mod installation
+- Mod removal
+- Mod activation and deactivation
+- Mod version information
+- Mod loader compatibility
+- Dependency checking
+- Duplicate detection
+- Mod conflict warnings
+- Import and export
+- Local file selection
+
+Never silently delete user mods.
+
+8. Graphics and shader settings
+
+Include compatible rendering options:
+
+- GL4ES
+- Zink/Vulkan where supported
+- OpenGL configuration
+- Renderer selection
+- Shader compatibility checking
+- Resolution scaling
+- Texture settings
+- Graphics profiles
+
+Detect hardware capabilities before enabling incompatible rendering options.
+
+9. World and server manager
+
+World manager:
+
+- Import worlds
+- Export worlds
+- Backup worlds
+- Restore backups
+- Rename worlds
+- Delete with confirmation
+
+Server manager:
+
+- Add server
+- Edit server
+- Remove server
+- Save server address
+- Connection status where available
+
+10. Touch controls and gameplay
+
+Implement:
+
+- Custom touch controls
+- Adjustable button positions
+- Button size controls
+- Opacity settings
+- Multi-touch
+- Keyboard support
+- Mouse support
+- Gamepad support
+- Custom control profiles
+- Landscape gameplay
+- Immersive fullscreen mode
+
+11. Authentication and security
+
+- Support legitimate Microsoft account authentication.
+- Use secure OAuth flows.
+- Never collect or store Microsoft passwords.
+- Store tokens securely.
+- Provide logout functionality.
+- Never distribute copyrighted Minecraft game files.
+- Let users obtain game assets through legitimate authenticated channels.
+
+12. Download manager
+
+Include:
+
+- Download queue
+- Download progress
+- Download speed
+- Pause and resume where supported
+- Retry failed downloads
+- Storage availability checks
+- Download verification
+- Clear error messages
+
+13. Application settings
+
+Include:
+
+- Dark and light themes
+- Language selection
+- Default Java runtime
+- Default Minecraft version
+- Storage location
+- Download preferences
+- Notification preferences
+- Crash logs
+- Debug mode
+- Backup and restore
+
+14. Performance and stability
+
+The launcher must:
+
+- Work on supported low-end and high-end Android devices.
+- Avoid unnecessary background services.
+- Use efficient memory management.
+- Handle network failures.
+- Handle installation failures.
+- Detect insufficient storage.
+- Recover from crashes where possible.
+- Preserve user data.
+- Provide meaningful diagnostics.
+
+Do not promise identical FPS on every device.
+
+15. Architecture
+
+Organize code into maintainable modules:
+
+- app
+- core
+- launcher
+- runtime
+- installer
+- versionmanager
+- modmanager
+- graphics
+- performance
+- authentication
+- downloads
+- storage
+- settings
+- ui
+
+Separate the launcher interface from the Minecraft execution engine.
+
+16. Development requirements
+
+Work in milestones.
+
+MILESTONE 1:
+Inspect upstream repositories, licenses, dependencies and build requirements.
+
+MILESTONE 2:
+Create GOPAL GAME'S branding and reproduce the reference UI.
+
+MILESTONE 3:
+Integrate and build the Java runtime foundation.
+
+MILESTONE 4:
+Implement Minecraft version installation and game launching.
+
+MILESTONE 5:
+Implement mod management and graphics configuration.
+
+MILESTONE 6:
+Implement performance monitoring and device-aware optimization.
+
+MILESTONE 7:
+Implement touch controls, worlds, servers and settings.
+
+MILESTONE 8:
+Run functional tests, fix build errors, test on real Android devices and generate a release APK.
+
+17. Strict development rules
+
+- Never create fake buttons.
+- Never use placeholder functionality while claiming a feature works.
+- Every button must perform its intended operation.
+- Never replace a working upstream runtime with an untested implementation.
+- Never remove existing functional features without a reason.
+- Preserve user data during updates.
+- Document all dependencies.
+- Keep third-party licenses and notices.
+- Provide build instructions.
+- Provide clear error messages.
+- Test every major feature.
+
+FINAL DELIVERABLE
+
+Deliver a complete Android Studio project named GOPAL GAME'S.
+
+Provide:
+
+1. Full source code.
+2. Gradle configuration.
+3. Integrated launcher runtime.
+4. Reference-matched Android UI.
+5. Working Minecraft installation.
+6. Working Java runtime management.
+7. Working game launch functionality.
+8. Performance settings.
+9. Mod management.
+10. Debug and release APK build instructions.
+
+The final application must be a functional Android Minecraft Java Edition launcher, not merely a visual mockup.

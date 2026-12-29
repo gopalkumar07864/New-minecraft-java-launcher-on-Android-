@@ -1,0 +1,160 @@
+You are a senior Android developer and Minecraft Java Edition launcher engineer.
+
+I have an existing Android application named GOPAL GAME'S – Minecraft Java Edition Launcher.
+
+The app is already built and its UI is working. However, there is a critical download problem: when users download a Minecraft version, the launcher downloads only approximately 40 MB instead of downloading the complete Minecraft game installation.
+
+Your task is to inspect, debug, and completely fix the existing download and installation system.
+
+IMPORTANT: Do not redesign the existing UI, remove existing features, or create a new unrelated project. Preserve the current GOPAL GAME'S branding, screens, navigation, theme, and functionality.
+
+1. Fix the incomplete download problem
+
+Inspect the complete existing download implementation and identify why downloads stop at approximately 40 MB.
+
+Check:
+
+- Incorrect download URLs.
+- Hardcoded download-size limits.
+- Premature download completion.
+- Incorrect HTTP response handling.
+- Missing asset downloads.
+- Missing libraries and dependencies.
+- Incorrect version metadata parsing.
+- Incorrect download progress calculations.
+- Missing file integrity verification.
+- Incorrect coroutine or background task cancellation.
+- Storage and permission errors.
+
+Remove any fake download simulation or hardcoded 40 MB download behavior.
+
+2. Implement the real Minecraft Java version downloader
+
+Use official Minecraft version metadata and download manifests.
+
+Official manifest:
+https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+
+For every selected Minecraft version:
+
+1. Fetch the official version manifest.
+2. Fetch the selected version's JSON metadata.
+3. Download the correct Minecraft client JAR.
+4. Download every required library.
+5. Download the complete asset index.
+6. Download all referenced asset objects.
+7. Download required native libraries.
+8. Verify SHA-1 hashes and file sizes wherever provided.
+9. Store all files in the correct Minecraft directory structure.
+10. Generate or prepare the required version installation metadata.
+
+Never use fake, incomplete, or placeholder Minecraft files.
+
+3. Complete installation support
+
+Support:
+
+- Vanilla Minecraft Java Edition.
+- Fabric Loader.
+- Forge.
+- NeoForge, where compatible.
+- Quilt, where compatible.
+
+Respect each loader's official metadata and dependency requirements.
+
+Do not claim a version is installed until all required installation steps have completed successfully.
+
+4. Real download manager
+
+Implement:
+
+- Actual download progress based on bytes received.
+- Total download size when known.
+- Download speed.
+- Estimated remaining time.
+- Pause and resume where supported.
+- Retry failed downloads.
+- Cancel downloads.
+- Concurrent downloads with configurable limits.
+- SHA-1 verification.
+- Proper error messages.
+- Persistent download state across app restarts.
+
+Never display fabricated progress or success messages.
+
+5. Java runtime and launching
+
+Inspect the existing runtime implementation.
+
+Ensure:
+
+- Correct Java runtime for the selected Minecraft version.
+- Correct Android CPU architecture.
+- Correct library and native-library loading.
+- Correct Minecraft launch arguments.
+- Correct working directory.
+- Correct game asset paths.
+- Correct classpath construction.
+- Compatible renderer integration.
+
+Do not simply open the downloaded JAR file. Properly launch Minecraft Java Edition through the Android-compatible runtime and renderer architecture already used by the project.
+
+6. Storage and performance
+
+- Use Android-compatible storage APIs.
+- Avoid loading entire large files into RAM.
+- Use streaming downloads.
+- Support low-storage error detection.
+- Clean up incomplete downloads safely.
+- Preserve valid downloaded files.
+- Avoid downloading the same verified file repeatedly.
+- Keep UI responsive during downloads.
+
+7. Testing
+
+Test actual installation of multiple Minecraft versions, including:
+
+- Minecraft 1.8.9
+- Minecraft 1.12.2
+- Minecraft 1.16.5
+- Minecraft 1.20.1
+- Minecraft 1.21.x, where supported.
+
+For each test:
+
+- Confirm the correct client JAR exists.
+- Confirm required libraries exist.
+- Confirm assets are downloaded.
+- Verify file hashes.
+- Confirm installation metadata.
+- Test actual launch where the Android environment supports it.
+
+8. Important restrictions
+
+- Do not download pirated or modified Minecraft game files.
+- Use official Minecraft metadata and legitimate download sources.
+- Do not bypass Microsoft/Mojang authentication.
+- Do not claim successful installation if files are missing.
+- Do not promise that every Minecraft version or mod loader is compatible with every Android device.
+- Preserve all applicable third-party licenses and notices.
+
+9. Final delivery
+
+First inspect the entire existing project and identify the root cause of the 40 MB limit.
+
+Then implement the fix in the existing source code.
+
+Build a new debug APK and, if the build succeeds, a release APK.
+
+Provide:
+
+- Exact root cause.
+- Files changed.
+- Features fixed.
+- Versions actually tested.
+- Build results.
+- APK output path.
+
+Do not merely explain what should be done. Make the actual code changes and verify the implementation.
+
+The final goal is to make GOPAL GAME'S a functional Minecraft Java Edition launcher that downloads complete, verified game installations instead of stopping at approximately 40 MB.

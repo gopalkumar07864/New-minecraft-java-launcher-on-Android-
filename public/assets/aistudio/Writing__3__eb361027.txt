@@ -1,0 +1,249 @@
+GOPAL GAME'S — FINAL REAL MINECRAFT JAVA LAUNCH FAILURE FIX
+
+IMPORTANT: My existing GOPAL GAME'S Android launcher is already implemented. Most launcher features are working. Minecraft version management, Java runtime installation, launcher UI and other existing functionality must be preserved.
+
+The ONLY current priority is fixing the actual Minecraft Java Edition game launch pipeline.
+
+Do not redesign the app. Do not create a new launcher. Do not replace working features with mock implementations.
+
+1. ACTUAL DEVICE LOG EVIDENCE
+
+The latest launch diagnostics show:
+
+Minecraft version: 1.21.4
+Loader: Vanilla
+Main class: net.minecraft.client.main.Main
+Device ABI: arm64-v8a
+Surface: 720x1640
+OpenGL ES: 3
+Selected renderer: opengles2
+Java runtime: Java 21
+Classpath entries: 71
+versionComplete=true
+runtimeInstalled=true
+
+The launch log reports:
+
+[ERROR/Bridge]: Missing required native components:
+libpojavexec.so
+libglfw.so / lwjgl-glfw-classes.jar
+libgl4es_114.so / libgl4es.so
+
+Additional warnings:
+
+- JNI JVM Bootstrap: libpojavexec.so missing.
+- Android GLFW / LWJGL3 Bridge missing.
+- OpenGL Translator (GL4ES) missing.
+
+Renderer diagnostics report:
+OpenGL ES / EGL initialization error with 'gl4es'.
+
+A separate diagnostic also reports a checksum/integrity failure involving downloaded archives or assets.
+
+The Java 21 runtime is currently selected by the launch process. Java 25 has a separate download integrity warning and must not be confused with the currently selected Java 21 runtime.
+
+2. FIRST: INSPECT THE REAL IMPLEMENTATION
+
+Inspect the entire existing launch pipeline, including:
+
+- LauncherActivity and launch-related Kotlin/Java classes.
+- JVM bootstrap implementation.
+- JNI declarations.
+- Native library loading code.
+- Gradle configuration.
+- AndroidManifest.xml.
+- CMakeLists.txt and ndk-build files.
+- app/src/main/jni/.
+- app/src/main/jniLibs/.
+- LWJGL dependencies.
+- GLFW integration.
+- Renderer selection.
+- EGL initialization.
+- GL4ES integration.
+- Java runtime configuration.
+- Game directory and library paths.
+
+Determine exactly which components are missing and why the launcher currently tries to load them.
+
+Check whether the native source code staged in the project actually implements the expected JNI functions.
+
+Do not assume that creating an empty library or adding a filename will solve the problem.
+
+3. FIX THE JNI / JVM EXECUTION BRIDGE
+
+Resolve libpojavexec.so properly.
+
+- Identify the exact compatible upstream PojavLauncher or Amethyst implementation.
+- Inspect its source, JNI symbols and build configuration.
+- Build the actual native implementation for arm64-v8a.
+- Verify exported JNI functions.
+- Verify Java package/class names match native JNI symbols.
+- Verify dependencies and runtime loading paths.
+- Ensure JVM startup and shutdown work correctly.
+- Ensure Minecraft's main class can be invoked through the actual bridge.
+
+If additional native components such as libpojavexec_awt.so, libistdio.so or libexithook.so are required by the existing implementation, inspect and resolve them as well.
+
+Do not assume every project requires every library. Follow the actual source dependencies.
+
+4. FIX GLFW AND LWJGL3
+
+Resolve both:
+
+- libglfw.so
+- lwjgl-glfw-classes.jar
+
+Use a compatible Android-patched GLFW/LWJGL3 implementation.
+
+Inspect the actual upstream source:
+
+https://github.com/PojavLauncherTeam/lwjgl3
+
+Also inspect:
+
+https://github.com/AngelAuraMC/Amethyst-Android
+
+Verify:
+
+- Java class compatibility.
+- Native method compatibility.
+- JNI signatures.
+- Android input integration.
+- Touchscreen input.
+- Keyboard and mouse input.
+- Library loading order.
+- Correct arm64-v8a binaries.
+
+Do not substitute desktop GLFW binaries for Android-compatible ones.
+
+5. FIX GL4ES AND EGL RENDERING
+
+Resolve the graphics renderer failure.
+
+Investigate the correct GL4ES Android implementation and required library naming.
+
+Verify whether this project expects:
+
+- libgl4es_114.so
+- libgl4es.so
+- Another compatible upstream renderer binary.
+
+Determine the actual expected filename from the source code and configuration.
+
+Check:
+
+- EGL display initialization.
+- EGL context creation.
+- EGL surface creation.
+- OpenGL ES capability detection.
+- GL4ES initialization.
+- Renderer environment variables.
+- Native library load order.
+- Surface lifecycle.
+- Device GPU compatibility.
+
+The current log shows GLES=3 and POJAV_RENDERER=opengles2.
+
+Do not blindly change the renderer setting.
+
+Only enable GL4ES after the correct compatible library is actually integrated and verified.
+
+Provide a safe renderer fallback where supported.
+
+Do not report graphics initialization as successful merely because a renderer setting was saved.
+
+6. FIX DOWNLOAD INTEGRITY
+
+Investigate the separate checksum/integrity warning.
+
+Check:
+
+- Java 25 archive checksum.
+- Downloaded archive integrity.
+- Asset integrity.
+- Partial or interrupted downloads.
+- Expected versus actual SHA-256 values.
+- Extraction errors.
+
+Use trusted upstream checksum metadata.
+
+Do not disable checksum verification to hide the error.
+
+Do not delete or replace the currently working Java 21 runtime unnecessarily.
+
+7. VERIFY THE ACTUAL LAUNCH SEQUENCE
+
+Test in this order:
+
+1. Native library discovery.
+2. Native library loading.
+3. JNI bootstrap.
+4. JVM initialization.
+5. Java classpath construction.
+6. GLFW initialization.
+7. EGL initialization.
+8. GL4ES or selected renderer initialization.
+9. Minecraft client main class execution.
+10. Actual Minecraft menu rendering.
+11. Touch and keyboard input.
+12. World loading.
+13. Actual gameplay.
+
+Use Minecraft 1.21.4 Vanilla as the initial target and the currently selected Java 21 runtime, provided its compatibility is verified.
+
+If the runtime or renderer has a compatibility issue, diagnose it before changing configurations.
+
+8. NATIVE BUILD REQUIREMENTS
+
+If Google AI Studio cannot compile Android native libraries:
+
+- Prepare the exact Android NDK/CMake configuration.
+- Configure a reproducible Android Studio native build.
+- Pin compatible upstream source revisions.
+- Configure arm64-v8a.
+- Generate actual native libraries from source.
+- Package them into the correct APK directories.
+- Provide the exact build commands.
+
+Never generate fake .so files or empty JAR files.
+
+Never claim successful compilation without actual build evidence.
+
+9. PRESERVE EXISTING FUNCTIONALITY
+
+Do not break:
+
+- Existing launcher UI.
+- Account manager.
+- Version manager.
+- Java runtime manager.
+- Downloads.
+- HUD editor.
+- Keybinding engine.
+- PvP macro editor.
+- Multiplayer profiles.
+- Existing project branding.
+
+Make minimal, targeted changes.
+
+10. FINAL SUCCESS CRITERIA
+
+The fix is complete only when:
+
+- All required native components are present.
+- JNI bootstrap succeeds.
+- JVM initializes.
+- GLFW initializes.
+- EGL and renderer initialize.
+- Minecraft 1.21.4 reaches its actual main menu.
+- A test world can be opened.
+- Gameplay renders correctly.
+- Touch input works.
+
+After implementation, provide the new launch log and clearly identify which stages were actually tested.
+
+If any stage cannot be tested in the cloud environment, state exactly what must be tested on the physical Android device.
+
+Do not declare success based on unit tests, dependency filenames or simulated launch results.
+
+START NOW: Audit the actual existing project, identify the first failing component and implement the smallest verified fix. Do not make unrelated changes.

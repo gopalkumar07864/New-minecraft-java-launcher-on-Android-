@@ -1,0 +1,697 @@
+GOPAL GAME'S – ULTIMATE MEGA DEVELOPMENT PROMPT
+
+Complete Minecraft Java Launcher + Advanced Mobile PvP + Universal Input System + Runtime Engine
+
+You are a senior Android developer, Minecraft Java launcher engineer, Kotlin developer, native Android developer and game input-system specialist.
+
+Your task is to transform my existing Android application, GOPAL GAME'S, into a fully functional, advanced Minecraft Java Edition launcher with professional PC-like mobile PvP controls.
+
+This is an existing project. You must upgrade the current source code rather than create a completely different application.
+
+==================================================
+
+1. MOST IMPORTANT PROJECT RULES
+
+==================================================
+
+1. First thoroughly inspect the complete existing source code.
+2. Understand the current architecture, dependencies, native libraries and launcher implementation.
+3. Preserve the existing GOPAL GAME'S branding, application identity, UI theme, navigation and existing working features.
+4. Do not unnecessarily redesign existing screens.
+5. Do not delete or replace functional components.
+6. Reuse compatible existing components and libraries.
+7. Use Amethyst-Android/PojavLauncher architecture as a technical reference where appropriate.
+
+Reference repositories:
+
+https://github.com/AngelAuraMC/Amethyst-Android
+
+https://github.com/PojavLauncherTeam/PojavLauncher
+
+Do not blindly copy source files or native libraries. Check compatibility, licenses and required notices before integrating anything.
+
+Implement real functionality, not placeholder buttons, fake success messages or decorative screens.
+
+==================================================
+
+2. REAL MINECRAFT JAVA ENGINE
+
+==================================================
+
+The primary objective is to make actual Minecraft Java Edition run on Android.
+
+Implement the required launcher architecture, including:
+
+- Minecraft version metadata resolution.
+- Official client JAR downloading.
+- Game libraries.
+- Asset indexes.
+- Asset downloads.
+- Native library management.
+- Java runtime integration.
+- Game argument generation.
+- Classpath generation.
+- Game directory management.
+- Environment configuration.
+- Renderer integration.
+- Surface lifecycle management.
+- Input event routing.
+- Crash diagnostics.
+
+Integrate compatible native components required by the actual Minecraft execution pipeline.
+
+Investigate and implement the required equivalents of:
+
+- libpojavexec.so
+- libglfw.so
+- LWJGL components.
+- Compatible GL translation libraries.
+- Required JNI bridges.
+- Renderer-specific native dependencies.
+
+Use the appropriate upstream implementation and build process.
+
+Do not create empty native libraries just to remove missing-library errors.
+
+Do not claim real gameplay works until actual Minecraft gameplay has been tested.
+
+==================================================
+
+3. COMPLETE CUSTOM HUD EDITOR
+
+==================================================
+
+Create a complete PojavLauncher-style custom touch-control editor.
+
+Users should be able to:
+
+- Add custom buttons.
+- Remove buttons.
+- Duplicate buttons.
+- Drag buttons anywhere.
+- Resize buttons.
+- Change button opacity.
+- Change colors.
+- Change backgrounds.
+- Change labels.
+- Change icons.
+- Configure transparency.
+- Configure button size.
+- Configure button spacing.
+- Configure button positions.
+- Configure button visibility.
+- Create multiple layouts.
+- Save layouts.
+- Import layouts.
+- Export layouts.
+- Reset to default.
+- Switch layouts without restarting the game where possible.
+
+Provide predefined layouts:
+
+- Beginner.
+- Standard.
+- Survival.
+- Creative.
+- PvP.
+- Competitive PvP.
+- Minimal.
+- Controller.
+
+Support standard Minecraft controls:
+
+W, A, S, D, Space, Shift, Ctrl, E, Q, F, T, Esc, inventory, attack, use, hotbar 1–9 and other supported keyboard inputs.
+
+Provide a live HUD preview.
+
+All layouts must persist across application restarts.
+
+Support different screen sizes, orientations and aspect ratios.
+
+==================================================
+
+4. ADVANCED PC-STYLE KEYBINDING ENGINE
+
+==================================================
+
+Implement a real keyboard and mouse input mapping engine.
+
+Support:
+
+- Single-key binding.
+- Multiple-key binding.
+- Modifier keys.
+- Shift.
+- Ctrl.
+- Alt.
+- Mouse left click.
+- Mouse right click.
+- Mouse middle click.
+- Mouse movement.
+- Scroll wheel.
+- Key-down.
+- Key-up.
+- Hold.
+- Release.
+- Toggle.
+- Repeat.
+- Sequential actions.
+- Configurable timing.
+
+One mobile button must be capable of triggering multiple configured keyboard and mouse actions.
+
+These actions must reach the actual Minecraft input pipeline.
+
+Do not implement fake visual key presses.
+
+Ensure correct event ordering and prevent stuck keys.
+
+==================================================
+
+5. ADVANCED PVP COMBO AND MACRO ENGINE
+
+==================================================
+
+This is one of the most important features of GOPAL GAME'S.
+
+Build a professional visual PvP combo editor.
+
+Allow users to create custom action sequences using:
+
+- Keyboard events.
+- Mouse events.
+- Hotbar selection.
+- Key hold.
+- Key release.
+- Mouse hold.
+- Mouse release.
+- Configurable delays.
+- Repeated actions.
+- Conditional waits where supported.
+
+Every action must be independently editable.
+
+Provide:
+
+- Add action.
+- Remove action.
+- Reorder actions.
+- Edit action.
+- Duplicate action.
+- Configure timing.
+- Configure hold duration.
+- Record actions.
+- Preview sequences.
+- Save named combos.
+- Import/export combos.
+- Assign combos to custom HUD buttons.
+- Cancel running combos.
+
+PVP COMBO EXAMPLE: MACE + AXE
+
+Create a configurable sequence such as:
+
+1. Select hotbar slot 4.
+2. Perform the configured right-click/hold action.
+3. Release right-click.
+4. Select hotbar slot 2.
+5. Perform the configured right-click/hold action.
+6. Release right-click.
+7. Return to hotbar slot 4.
+
+The user must be able to modify all actions, timings and key assignments.
+
+Do not hardcode one particular combo.
+
+Allow users to create different combos for different PvP strategies.
+
+==================================================
+
+6. MULTIPLAYER PVP COMPATIBILITY
+
+==================================================
+
+Maximize legitimate multiplayer compatibility.
+
+The input system must operate through the real Minecraft client input pipeline.
+
+Support configurable server-specific profiles.
+
+Users should be able to create profiles for different multiplayer servers.
+
+Each profile should store:
+
+- HUD layout.
+- Keybindings.
+- PvP combos.
+- Action timing.
+- Hold durations.
+- Macro enable/disable state.
+- Input preferences.
+
+Implement:
+
+1. Per-server control profiles.
+2. Configurable action timing.
+3. Adjustable hold durations.
+4. Latency-aware timing recommendations.
+5. Reliable key-down and key-up handling.
+6. Mouse input routing.
+7. Combo cancellation.
+8. Overlapping macro prevention.
+9. Input conflict detection.
+10. Safe release of held inputs.
+11. Server-specific compatibility warnings.
+12. Manual-input mode.
+13. Macro execution diagnostics.
+
+IMPORTANT MULTIPLAYER RULES:
+
+- Do not bypass anti-cheat.
+- Do not bypass server restrictions.
+- Do not inject unauthorized code.
+- Do not manipulate server packets to gain unfair advantages.
+- Do not claim that macros are permitted on every server.
+- Do not claim 100% compatibility where server-side restrictions prevent it.
+
+If a server prohibits automated combos, clearly warn the user and provide manual-input mode.
+
+The launcher must never falsely report that a combo succeeded merely because its input sequence was sent.
+
+==================================================
+
+7. COMPLETE MINECRAFT VERSION MANAGER
+
+==================================================
+
+Use the official Minecraft version manifest:
+
+https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+
+Implement:
+
+- Release versions.
+- Snapshot versions.
+- Historical versions.
+- Old versions.
+- Version search.
+- Version installation.
+- Version repair.
+- Version deletion.
+- Download verification.
+- Version isolation.
+- Download progress.
+- Retry failed downloads.
+
+Support compatible loaders:
+
+- Vanilla.
+- Fabric.
+- Forge.
+- NeoForge.
+- Quilt.
+
+Resolve each version's actual dependencies and required Java version.
+
+Do not assume all loaders work with all Minecraft versions.
+
+Do not distribute copyrighted game files as part of the launcher APK.
+
+==================================================
+
+8. AUTOMATIC JAVA RUNTIME MANAGER
+
+==================================================
+
+Implement a complete automatic Java runtime manager.
+
+Support compatible runtimes:
+
+- Java 8.
+- Java 17.
+- Java 21.
+- Java 25.
+- Future Java releases when available and compatible.
+
+Runtime source:
+
+https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases
+
+Use verified Android-compatible runtime builds.
+
+Implement:
+
+- Dynamic runtime release discovery.
+- Android ABI detection.
+- ARM64 support.
+- Other architectures only where supported.
+- Automatic Java requirement detection.
+- Automatic runtime selection.
+- Runtime downloading.
+- Download progress.
+- Checksum verification where available.
+- Safe extraction.
+- Installation.
+- Runtime registry.
+- Runtime repair.
+- Runtime removal.
+- Runtime reuse.
+- Manual runtime selection.
+
+The launcher must automatically choose the appropriate runtime for the selected Minecraft version.
+
+Do not download an incompatible desktop JDK and assume it can run on Android.
+
+Do not assume Java 25 works with every Minecraft version.
+
+Do not promise universal support for future Java versions.
+
+==================================================
+
+9. ACCOUNT AUTHENTICATION
+
+==================================================
+
+Implement legitimate account authentication.
+
+Support:
+
+A. Microsoft/Minecraft account authentication using supported official OAuth authentication.
+
+B. Ely.by authentication using its currently supported official authentication API and documented integration.
+
+Features:
+
+- Login.
+- Logout.
+- Account switching.
+- Token refresh.
+- Authentication status.
+- Profile retrieval.
+- Secure token storage.
+- Authentication error handling.
+- Account management.
+
+Never collect passwords using an unofficial fake login page.
+
+Never forge Minecraft access tokens.
+
+Never bypass official account ownership requirements.
+
+Ely.by support must not be presented as guaranteed access to official Minecraft ownership or every multiplayer server.
+
+==================================================
+
+10. SKIN AND CAPE MANAGER
+
+==================================================
+
+Implement:
+
+- Current skin preview.
+- Skin retrieval.
+- Skin upload where supported.
+- Skin switching where supported.
+- Profile refresh.
+- Cape display where supported.
+- Account-specific skin management.
+
+Respect each authentication provider's actual API capabilities.
+
+==================================================
+
+11. SMART DOWNLOAD MANAGER
+
+==================================================
+
+Create a professional download manager for game versions, assets, libraries, runtimes and supported add-ons.
+
+Implement:
+
+- Parallel downloads where safe.
+- Download queue.
+- Pause/resume where supported.
+- Retry.
+- Cancel.
+- Progress.
+- Download speed.
+- Download size.
+- File verification.
+- Storage management.
+- Failed download recovery.
+- Duplicate download prevention.
+
+Never display a successful installation until files have been verified and the installation has completed.
+
+==================================================
+
+12. GOOGLE DRIVE APK BACKUP
+
+==================================================
+
+After successfully building the APK, provide an optional developer backup workflow.
+
+Use the official Google Drive API.
+
+Requirements:
+
+- Secure Google OAuth.
+- Explicit user authorization.
+- Destination folder selection.
+- Upload the actual generated APK.
+- Preserve filename.
+- Upload progress.
+- Completion verification.
+- Retry on failure.
+- Display uploaded file link.
+
+Suggested filename:
+
+GOPAL_GAMES_Minecraft_Launcher.apk
+
+Do not hardcode Google credentials.
+
+Do not upload without authorization.
+
+This is a developer build-backup workflow, not automatic collection of users' personal files.
+
+==================================================
+
+13. PERFORMANCE AND DEVICE OPTIMIZATION
+
+==================================================
+
+Implement:
+
+- RAM recommendations.
+- Graphics settings.
+- Render distance.
+- FPS settings.
+- Resolution scaling.
+- Renderer selection.
+- Battery-aware recommendations.
+- Thermal-aware recommendations.
+- ABI detection.
+- Native compatibility detection.
+- Crash diagnostics.
+
+Do not claim guaranteed FPS improvements.
+
+Do not enable unsupported renderer features.
+
+==================================================
+
+14. GAMEPAD AND EXTERNAL KEYBOARD SUPPORT
+
+==================================================
+
+Support compatible:
+
+- Bluetooth controllers.
+- USB controllers.
+- External keyboards.
+- External mice.
+
+Implement:
+
+- Button mapping.
+- Axis mapping.
+- Sensitivity.
+- Deadzone settings.
+- Custom controller profiles.
+- Keyboard shortcuts.
+- Mouse sensitivity.
+- Input-device detection.
+
+All input must reach the actual game engine.
+
+==================================================
+
+15. CRASH DOCTOR AND DIAGNOSTICS
+
+==================================================
+
+Implement a real diagnostic system.
+
+Detect and explain:
+
+- Missing native libraries.
+- Incompatible Java runtime.
+- Invalid game metadata.
+- Missing assets.
+- Corrupted downloads.
+- Renderer failures.
+- Memory allocation errors.
+- Native crashes.
+- Input initialization failures.
+
+Display relevant log information.
+
+Provide safe repair suggestions.
+
+Never hide errors or display fake success messages.
+
+==================================================
+
+16. TESTING REQUIREMENTS
+
+==================================================
+
+Do not mark a module complete simply because its UI exists.
+
+Test the actual functionality.
+
+HUD:
+
+- Add/remove buttons.
+- Drag/resize.
+- Save/reload.
+- Profile switching.
+
+Keybinding:
+
+- Single key.
+- Multiple keys.
+- Key-down/key-up.
+- Mouse input.
+- Modifier keys.
+
+PvP:
+
+- Mace/Axe sequence.
+- Timing accuracy.
+- Cancellation.
+- Input release.
+- Focus loss.
+- Profile switching.
+
+Runtime:
+
+- Runtime installation.
+- ABI matching.
+- Automatic Java selection.
+- Runtime reuse.
+
+Minecraft:
+
+- Actual game launch.
+- Actual Minecraft main menu.
+- Actual single-player world.
+- Actual gameplay input.
+- Actual multiplayer connection where test accounts and servers are available.
+
+Do not claim multiplayer testing if it has not actually been performed.
+
+If no physical Android device is available, report that limitation and provide a build ready for physical-device testing.
+
+==================================================
+
+17. DEVELOPMENT AND BUILD RULES
+
+==================================================
+
+Before making changes:
+
+1. Audit the entire project.
+2. Identify all existing functional components.
+3. Identify missing native dependencies.
+4. Identify incompatible dependencies.
+5. Prepare an implementation plan.
+6. Preserve the original source and create backups.
+
+Implement the modules in a controlled integration process.
+
+Resolve Gradle, Kotlin, Android NDK, CMake and JNI issues properly.
+
+Use compatible dependency versions.
+
+Do not replace functional source code with placeholder implementations.
+
+Do not silently remove existing features.
+
+Do not fabricate successful tests.
+
+Respect all third-party licenses.
+
+==================================================
+
+18. FINAL APK EXPORT
+
+==================================================
+
+After completing implementation:
+
+1. Build the actual Android APK.
+2. Resolve build errors.
+3. Verify APK generation.
+4. Verify application package and signing configuration.
+5. Confirm the APK can be installed.
+6. Preserve the complete source code.
+7. Provide the exact APK output path.
+8. Provide supported Android architectures.
+9. Provide a list of actually implemented features.
+10. Provide a list of tested features.
+11. Clearly identify anything not yet tested.
+12. Offer optional Google Drive backup.
+
+Final APK filename:
+
+GOPAL_GAMES_Minecraft_Launcher.apk
+
+==================================================
+
+FINAL OBJECTIVE
+
+==================================================
+
+Transform GOPAL GAME'S into a professional Minecraft Java Android launcher with:
+
+- Actual Minecraft Java gameplay.
+- Complete custom HUD editor.
+- PC-style keyboard and mouse controls.
+- Advanced configurable PvP combo engine.
+- Multiplayer-specific control profiles.
+- Legitimate server compatibility.
+- Minecraft version manager.
+- Automatic compatible Java runtime manager.
+- Microsoft authentication.
+- Ely.by integration where officially supported.
+- Skin and cape manager.
+- Smart download manager.
+- Gamepad support.
+- Crash Doctor.
+- Google Drive APK backup.
+
+MOST IMPORTANT:
+
+Preserve the existing GOPAL GAME'S project and branding.
+
+Prioritize real working functionality over appearance.
+
+Do not stop after creating UI screens.
+
+Do not claim success without actual implementation and verification.
+
+If a feature cannot be completed because of missing dependencies, unavailable hardware or upstream limitations, explain the exact reason and implement everything else that can be completed.
+
+Work through the entire project systematically and deliver a buildable, testable Android application.

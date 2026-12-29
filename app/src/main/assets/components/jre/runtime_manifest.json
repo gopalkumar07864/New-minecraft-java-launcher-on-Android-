@@ -1,0 +1,30 @@
+{
+  "upstreamRepository": "https://github.com/AngelAuraMC/Amethyst-Android",
+  "legacyReference": "https://github.com/PojavLauncherTeam/PojavLauncher",
+  "license": "LGPL-3.0",
+  "bundleDirectory": "app/src/main/assets/components/jre",
+  "note": "Place Android-compiled OpenJDK JRE folders (jre-8, jre-17, jre-21) here before building locally in Android Studio. GOPAL GAME'S automatically unpacks bundled JREs on first launch and validates ABI compatibility.",
+  "runtimes": [
+    {
+      "majorVersion": 8,
+      "folderName": "jre-8",
+      "minecraftVersions": "1.7.10 - 1.16.5",
+      "supportedAbis": ["arm64-v8a", "armeabi-v7a", "x86_64"],
+      "expectedFiles": ["bin/java", "release"]
+    },
+    {
+      "majorVersion": 17,
+      "folderName": "jre-17",
+      "minecraftVersions": "1.17 - 1.20.4",
+      "supportedAbis": ["arm64-v8a", "x86_64"],
+      "expectedFiles": ["bin/java", "release"]
+    },
+    {
+      "majorVersion": 21,
+      "folderName": "jre-21",
+      "minecraftVersions": "1.20.5 - 1.21.x",
+      "supportedAbis": ["arm64-v8a", "x86_64"],
+      "expectedFiles": ["bin/java", "release"]
+    }
+  ]
+}

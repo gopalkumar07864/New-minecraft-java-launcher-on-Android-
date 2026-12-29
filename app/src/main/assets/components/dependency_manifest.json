@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "upstreamSource": {
+    "repository": "https://github.com/AngelAuraMC/Amethyst-Android",
+    "tag": "1.1.7",
+    "commit": "56194e3d317a407c452dfc243722877bf552cf83",
+    "artifactUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+    "artifactSha256": "6b5579e93f50a62f4d96279683bb447325e5a4de9015deae787eee56c248211f",
+    "license": "LGPL-3.0",
+    "ndkVersion": "27.3.13750724",
+    "bytehookVersion": "1.0.9"
+  },
+  "legacyReference": {
+    "repository": "https://github.com/PojavLauncherTeam/PojavLauncher",
+    "archived": true,
+    "lastRelease": "gladiolus",
+    "headCommit": "b12ad048157b3aa255d078c235dd4571e1900309"
+  },
+  "libistdioResolution": {
+    "existsAsSeparateLibrary": false,
+    "actualOrigin": "stdio_is.c compiled directly into libpojavexec.so (LOCAL_MODULE := pojavexec in app_pojavlauncher/src/main/jni/Android.mk)",
+    "exportedSymbolsVerified": [
+      "Java_net_kdt_pojavlaunch_Logger_begin",
+      "Java_net_kdt_pojavlaunch_Logger_appendToLog",
+      "Java_net_kdt_pojavlaunch_Logger_setLogListener",
+      "Java_net_kdt_pojavlaunch_utils_JREUtils_setupExitMethod"
+    ]
+  },
+  "targetAbi": "arm64-v8a",
+  "nativeLibraries": [
+    {
+      "fileName": "libpojavexec.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libpojavexec.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 67128,
+      "sha256": "bbe0f336fe32360363e53451195dff6df9955f1e85f8214129565c1763f94e5b",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libdl.so",
+        "liblog.so",
+        "libandroid.so",
+        "libc.so",
+        "libm.so"
+      ],
+      "jniExportCount": 40,
+      "sampleJniExports": [
+        "JNI_OnLoad",
+        "Java_android_os_OpenJDKNativeRegister_nativeRegisterNatives",
+        "Java_android_view_Surface_nativeGetBridgeSurfaceAWT",
+        "Java_com_oracle_dalvik_VMLauncher_launchJVM",
+        "Java_net_kdt_pojavlaunch_Logger_appendToLog",
+        "Java_net_kdt_pojavlaunch_Logger_begin",
+        "Java_net_kdt_pojavlaunch_Logger_setLogListener",
+        "Java_net_kdt_pojavlaunch_Tools_00024SDL_initializeControllerSubsystems"
+      ],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libpojavexec_awt.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libpojavexec_awt.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 12840,
+      "sha256": "032b34a1b34dcfb2a6c1c1a24fdb6d4f2519d31e561af0dde71f45c08d695f23",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 11,
+      "sampleJniExports": [
+        "JNI_OnLoad",
+        "Java_com_github_caciocavallosilano_cacio_ctc_CTCClipboard_nPutClipboardData",
+        "Java_com_github_caciocavallosilano_cacio_ctc_CTCClipboard_nQuerySystemClipboard",
+        "Java_net_java_openjdk_cacio_ctc_CTCClipboard_nPutClipboardData",
+        "Java_net_java_openjdk_cacio_ctc_CTCClipboard_nQuerySystemClipboard",
+        "Java_net_java_openjdk_cacio_ctc_CTCDesktopPeer_openFile",
+        "Java_net_java_openjdk_cacio_ctc_CTCDesktopPeer_openUri",
+        "Java_net_kdt_pojavlaunch_AWTInputBridge_nativeClipboardReceived"
+      ],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libexithook.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libexithook.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 10256,
+      "sha256": "1c6046829ae928dca9699ad388a26c91b73f65625b35c41ab4cdabb763ecfb1b",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libbytehook.so",
+        "libpojavexec.so",
+        "libdl.so",
+        "liblog.so",
+        "libc.so",
+        "libm.so"
+      ],
+      "jniExportCount": 1,
+      "sampleJniExports": [
+        "Java_net_kdt_pojavlaunch_utils_JREUtils_initializeHooks"
+      ],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libbytehook.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libbytehook.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 63488,
+      "sha256": "d750c5542eb6ba160e4fe40fb34330762f41dc910c4f34e5a159268e82dcae90",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 1,
+      "sampleJniExports": [
+        "JNI_OnLoad"
+      ],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "liblinkerhook.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/liblinkerhook.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 5064,
+      "sha256": "d9866fcb01a2ebe9f4fb9fb585920155cf54cd6bfaddf79e176ada7d17536948",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libawt_xawt.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libawt_xawt.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 7424,
+      "sha256": "0414e42c3633c0cb90217d4f4f68f9edf0bfea11404c427f6dd27466243089dd",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libawt_headless.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 34,
+      "sampleJniExports": [
+        "Java_java_awt_AWTEvent_initIDs",
+        "Java_java_awt_AWTEvent_nativeSetSource",
+        "Java_java_awt_Button_initIDs",
+        "Java_java_awt_Checkbox_initIDs",
+        "Java_java_awt_Component_initIDs",
+        "Java_java_awt_Container_initIDs",
+        "Java_java_awt_Cursor_finalizeImpl",
+        "Java_java_awt_Cursor_initIDs"
+      ],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libawt_headless.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libawt_headless.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 3984,
+      "sha256": "7a7a0f2bafe91badd4676a6c840935c823062e66886d44c108279406945d25b5",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libcutils.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libcutils.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 21320,
+      "sha256": "04258bb1ccef8f5097ddc32ae1fb2d57142ffc5999e96fa36bfab85e02e9e347",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "liblog.so",
+        "libc++_shared.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "core_jni_bridge"
+    },
+    {
+      "fileName": "libmobileglues.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libmobileglues.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 5972888,
+      "sha256": "6997ce7c46711bc1385638827a08ed8484737d65b0eb04097a11fdc1418dc884",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libandroid.so",
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libng_gl4es.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libng_gl4es.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 6837272,
+      "sha256": "f2676863da2f57130d92faa3d48ad0ecbff9e3087681d00ae15ee1691a3ad81e",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libandroid.so",
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libEGL_angle.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libEGL_angle.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 311784,
+      "sha256": "1134ae3db0ca2a25f2260de4e59a73f95ba0509f93dea05adcdc1ca4a9238d42",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libGLESv2_angle.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libGLESv2_angle.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 5581048,
+      "sha256": "18b4ae219a921c210036eee4ab3a7e2a3b1796039b6dcfb81e485d1b84ef6871",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libdl.so",
+        "libm.so",
+        "libnativewindow.so",
+        "liblog.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libzink_dri.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libzink_dri.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 12506640,
+      "sha256": "585fbd021a1195465d1f42c2be8d8aa3b770bda4155d4c7dd16a9dac08f3fff0",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libcutils.so",
+        "liblog.so",
+        "libsync.so",
+        "libglapi.so",
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libEGL_mesa.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libEGL_mesa.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 302520,
+      "sha256": "8fa8b21185a75506e28cd7020d9b8551c013afc1f3b227c028e038516c173f1e",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libglapi.so",
+        "libcutils.so",
+        "liblog.so",
+        "libnativewindow.so",
+        "libsync.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libglapi.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libglapi.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 404344,
+      "sha256": "4e790174e44ce55507b522840e757dba54d1c838d2df9650cfc33e41b616388b",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "dtNeeded": [
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "sampleJniExports": [],
+      "category": "renderer"
+    },
+    {
+      "fileName": "libOSMesa.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libOSMesa.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 13322080,
+      "sha256": "d6e96eb4bbbfbdcdf79a77ba72e018d8a93ccf4643d5c1591265f2b162ad3160",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libz.so",
+        "libm.so",
+        "liblog.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libVkLayer_khronos_timeline_semaphore.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libVkLayer_khronos_timeline_semaphore.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 214936,
+      "sha256": "f7915aed00c77c1e8ea5ee9dbd3410d0fa3cf35e91577716b16ea55873cb1c81",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "liblog.so",
+        "libandroid.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libfreetype.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libfreetype.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 706136,
+      "sha256": "9caeec136f7b997423b38b857918bc5b27d421e5410d63d3bcb6447a252d9406",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libgl4es_114.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libgl4es_114.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 2649480,
+      "sha256": "3dbcc87baae1436f2affb923eda053d7e256f0aa032654452e2b2092566f6b24",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "liblog.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libjnidispatch.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libjnidispatch.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 168176,
+      "sha256": "95fd6129757ceae73472b014c0c7e23a27a193adc4c355693706998aa4757be8",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libc.so",
+        "libdl.so",
+        "libm.so"
+      ],
+      "jniExportCount": 70,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "liblwjgl.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/liblwjgl.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 495456,
+      "sha256": "7cd38e1550505f47a941476a8ba8be0e2341822d1d66309fc7c8afb8b6ab5c37",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 1962,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "liblwjgl_nanovg.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/liblwjgl_nanovg.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 351376,
+      "sha256": "c599b785f8d871635a53c17efdf0c3e47a7135af4bf79f1a58fc82d319ab346c",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 270,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "liblwjgl_opengl.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/liblwjgl_opengl.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 360280,
+      "sha256": "2e5b83ed440507a928306f955db73d48261a33d55f131d665df329ecb7b664e7",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 2228,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "liblwjgl_stb.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/liblwjgl_stb.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 347408,
+      "sha256": "fbc9fb88310268f14150734a360c4e1839bd2bf81245d67b2bd4b38e63f43c46",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 215,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "liblwjgl_tinyfd.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/liblwjgl_tinyfd.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 81912,
+      "sha256": "0da99be886e3b7f22f36616ea3425a512cf5ebdeceb40ff250ef1efb427d7f43",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 11,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libopenal.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libopenal.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 15914936,
+      "sha256": "2d218342fd1cb08080d708a8a4104b69cfc1209b47773bf41e9bb9126cb9ef8e",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libOpenSLES.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libunpack200.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libunpack200.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 182864,
+      "sha256": "3b889feca8064c58546b3b599b2b4ef0f38c2736df08b6b26ba908f8f44568de",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libc.so",
+        "libdl.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    },
+    {
+      "fileName": "libvulkan_freedreno.so",
+      "installPath": "app/src/main/jniLibs/arm64-v8a/libvulkan_freedreno.so",
+      "abi": "arm64-v8a",
+      "sizeBytes": 7763168,
+      "sha256": "fb821e390a91d610d3d822d3b806ffc34ae85db5e496037e831b93224882048a",
+      "origin": "preexisting_preserved",
+      "sourceUrl": "PojavLauncher-3_openjdk.zip (user-supplied)",
+      "upstreamVersion": "v3_openjdk",
+      "upstreamCommit": "unknown_zip",
+      "dtNeeded": [
+        "libcutils.so",
+        "libhardware.so",
+        "liblog.so",
+        "libnativewindow.so",
+        "libsync.so",
+        "libm.so",
+        "libz.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "jniExportCount": 0,
+      "category": "preexisting_pojav_legacy"
+    }
+  ],
+  "componentAssets": [
+    {
+      "fileName": "arc_dns_injector.jar",
+      "installPath": "app/src/main/assets/components/arc_dns_injector/arc_dns_injector.jar",
+      "sizeBytes": 12324,
+      "sha256": "f89fb3c16c9b0c55421f96f57258298b6dc5553bfa45822fc74021f767dab8f5",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "ResConfHack.jar",
+      "installPath": "app/src/main/assets/components/caciocavallo/ResConfHack.jar",
+      "sizeBytes": 12329,
+      "sha256": "9b9e0df90d3555dfbe12b01f5fe0ec4f68ae116a35bc1d0c5a1ba327dd6e2d26",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "cacio-androidnw-1.10-SNAPSHOT.jar",
+      "installPath": "app/src/main/assets/components/caciocavallo/cacio-androidnw-1.10-SNAPSHOT.jar",
+      "sizeBytes": 45072,
+      "sha256": "6d7ff7a7c80f4a4412e8a5dea5ae6bf218985dab56b4ac61f32e39579de28633",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "cacio-shared-1.10-SNAPSHOT.jar",
+      "installPath": "app/src/main/assets/components/caciocavallo/cacio-shared-1.10-SNAPSHOT.jar",
+      "sizeBytes": 102755,
+      "sha256": "13c8021c04d471ba4a37c9d6e02594abccbb8aae0db2d0fa656a9204c90ecdbf",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "cacio-shared-1.18-SNAPSHOT.jar",
+      "installPath": "app/src/main/assets/components/caciocavallo17/cacio-shared-1.18-SNAPSHOT.jar",
+      "sizeBytes": 101584,
+      "sha256": "4dcbf69d8d70b27c9cb2f88dcea6f94b6eeb6d89c7282bf72d449e91fc61e63f",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "cacio-tta-1.18-SNAPSHOT.jar",
+      "installPath": "app/src/main/assets/components/caciocavallo17/cacio-tta-1.18-SNAPSHOT.jar",
+      "sizeBytes": 48586,
+      "sha256": "0e7ffac3e7245e6894547080b1da9e9a6c8ec953c103813e24ab8be478d5c504",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "forge_installer.jar",
+      "installPath": "app/src/main/assets/components/forge_installer/forge_installer.jar",
+      "sizeBytes": 80817,
+      "sha256": "36375fcc980a15ca93b37852169754017c6ce5389356f66a27ab136dfe05a4a3",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "libfreetype.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/libfreetype.so",
+      "sizeBytes": 723256,
+      "sha256": "e29baaa7677bb06931260f06abf8850af8073e550ea7d1a4556c75fb187d866d",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "liblwjgl.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/liblwjgl.so",
+      "sizeBytes": 511504,
+      "sha256": "70e8642abcd11a368c0b4cbbeae31e33f2e031553ba3a05f9375fc6b92c8a40f",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "liblwjgl_nanovg.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/liblwjgl_nanovg.so",
+      "sizeBytes": 361280,
+      "sha256": "bdb66cf94262bbd1fdcf4e07de61278301d68cfec9865cc99abac5dde2d1ddd5",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "liblwjgl_opengl.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/liblwjgl_opengl.so",
+      "sizeBytes": 351424,
+      "sha256": "c3b456be14c1dfd3969106c1a6e069ea2381b3044604962c97e9531086a6eb00",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "liblwjgl_stb.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/liblwjgl_stb.so",
+      "sizeBytes": 349272,
+      "sha256": "bb289be0e19aa9b997a6801b550fd9b056be8ee3fc9883e8cd8edfef4b969c94",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "liblwjgl_tinyfd.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/liblwjgl_tinyfd.so",
+      "sizeBytes": 83288,
+      "sha256": "2c58ffc3e7902ae80c6fa56e4a5416a78b10ebcf7aedf03e5d9a72d438ead5b5",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "liblwjgl_vma.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/liblwjgl_vma.so",
+      "sizeBytes": 492880,
+      "sha256": "fbb31358b6166cd8d3f92fcf877af1d0167e96e182f3bafe19e142800894848d",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "libshaderc.so",
+      "installPath": "app/src/main/assets/components/lwjgl-3.3.3-natives/arm64-v8a/libshaderc.so",
+      "sizeBytes": 8603992,
+      "sha256": "3ea0879da7809ab0ec74f8012ca7129e5383f4431d46d514171076f843a177f0",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "so"
+    },
+    {
+      "fileName": "jsr305.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/jsr305.jar",
+      "sizeBytes": 19936,
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-3.3.3-merged-modules.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-3.3.3-merged-modules.jar",
+      "sizeBytes": 1081872,
+      "sha256": "30c584c528d29dff46d081c2eb9320809ef33aff92ead459c58b881f10f7cc9b",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-freetype.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-freetype.jar",
+      "sizeBytes": 451815,
+      "sha256": "a9c05ef1df10e6a5b539a64bff5532fcf1d95c699e62978ae645ccc674de6864",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-lwjglx.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-lwjglx.jar",
+      "sizeBytes": 237225,
+      "sha256": "994df565b4439c75a984b95dd4bd30486448914419e3dbd2de37c9be76431b98",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-nanovg.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-nanovg.jar",
+      "sizeBytes": 126928,
+      "sha256": "d5e5e67b16a0f15b77c11a0e485085aa99c2897020b9098cbe5dc097fa71c228",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-openal.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-openal.jar",
+      "sizeBytes": 109538,
+      "sha256": "59dc4101e511eaacba1a38697b40925c7087d397fbe8d05f46b17e9eaee69e51",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-shaderc.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-shaderc.jar",
+      "sizeBytes": 24400,
+      "sha256": "47877bed40a97ea27e34d7a2ed90484b70ae717b7825c76332cc23975cb830ba",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-spvc.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-spvc.jar",
+      "sizeBytes": 127690,
+      "sha256": "6e276cdbd8d72ea930095a7a618a98476818fd4ce9aa62d4efd27f861ff6e188",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-stb.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-stb.jar",
+      "sizeBytes": 115903,
+      "sha256": "7a8145cadeee92d682515c8a37d561ed594026fa9d83a6b033eeaec4a587a010",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-tinyfd.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-tinyfd.jar",
+      "sizeBytes": 7711,
+      "sha256": "b1a62102ad86361fb3f68738cf13ef37d481a2e3b39bd04ce24de910dec7b79b",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-vma.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-vma.jar",
+      "sizeBytes": 98286,
+      "sha256": "4ccf9c0634e69a32a5cc2e7398adc8d9e1cc5f4b24abd08c6e371541ae9e17a7",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl-vulkan.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl-vulkan.jar",
+      "sizeBytes": 6106103,
+      "sha256": "f6dacf65dd28924f7057177a66b6690ec12367ad21d6f965e3eaa564ba2802f5",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl.jar",
+      "installPath": "app/src/main/assets/components/lwjgl3/3.3.3/lwjgl.jar",
+      "sizeBytes": 793777,
+      "sha256": "c26bc7db30a3414d907530eb3128c582612c10674328408e560feb5444ceefd1",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "lwjgl2_methods_injector.jar",
+      "installPath": "app/src/main/assets/components/methods_injector_agent/lwjgl2_methods_injector.jar",
+      "sizeBytes": 8730,
+      "sha256": "bf0e62c479163a05e77991b876cd9a00b962a3f25428c9c59b8c362e381a37e1",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "methods_injector_agent.jar",
+      "installPath": "app/src/main/assets/components/methods_injector_agent/methods_injector_agent.jar",
+      "sizeBytes": 13911,
+      "sha256": "c264b5cd2cf55dbe98d490f75a5a53b97e618ec644c6f8369c60f72bb251ca2f",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "jar"
+    },
+    {
+      "fileName": "log4j-rce-patch-1.12.xml",
+      "installPath": "app/src/main/assets/components/security/log4j-rce-patch-1.12.xml",
+      "sizeBytes": 1082,
+      "sha256": "6b25fd25687d81fcac656b2f154e14f634aa021ac65dcdbd95a57e9ffe15be62",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "xml"
+    },
+    {
+      "fileName": "log4j-rce-patch-1.21.2.xml",
+      "installPath": "app/src/main/assets/components/security/log4j-rce-patch-1.21.2.xml",
+      "sizeBytes": 1239,
+      "sha256": "552176d92572b9e7ca0dc462442f1e8319e379ff009e5593226b8e83a4866ee8",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "xml"
+    },
+    {
+      "fileName": "log4j-rce-patch-1.7.xml",
+      "installPath": "app/src/main/assets/components/security/log4j-rce-patch-1.7.xml",
+      "sizeBytes": 1155,
+      "sha256": "c5d65e1b2ff7b12ceb73b0064fe65e39da83042e820811db002b10d3e99229c7",
+      "origin": "downloaded_verified",
+      "sourceUrl": "https://github.com/AngelAuraMC/Amethyst-Android/releases/download/1.1.7/Amethyst.apk",
+      "upstreamVersion": "1.1.7",
+      "upstreamCommit": "56194e3d317a407c452dfc243722877bf552cf83",
+      "type": "xml"
+    }
+  ],
+  "licenseFilesCount": 27,
+  "runtimeOpenJdkDownloads": [
+    {
+      "major": 8,
+      "tag": "download_jre8",
+      "abi": "arm64-v8a",
+      "url": "https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases/download/download_jre8/jre8-android-arm64.tar.xz",
+      "sizeBytes": 28026736,
+      "sha256": "9a59124d9791957d55c68be664ab76831f336cf2e1e1cd4414220c6fdbf0e06d"
+    },
+    {
+      "major": 17,
+      "tag": "download",
+      "abi": "arm64-v8a",
+      "url": "https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases/download/download/jre17-android-arm64.tar.xz",
+      "sizeBytes": 26900804,
+      "sha256": "e162c860fe05ee4a4e4af7606437419879f6c748386a7b09fa77d10db6a64091"
+    },
+    {
+      "major": 21,
+      "tag": "download_jre21",
+      "abi": "arm64-v8a",
+      "url": "https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases/download/download_jre21/jre21-android-arm64.tar.xz",
+      "sizeBytes": 28675516,
+      "sha256": "8d41ec401ee59f7722df60ed991f81ad146e130452804bfdd8a05d3436f7bbfe"
+    },
+    {
+      "major": 25,
+      "tag": "download_jre25",
+      "abi": "arm64-v8a",
+      "url": "https://github.com/AngelAuraMC/angelauramc-openjdk-build/releases/download/download_jre25/jre25-android-arm64.tar.xz",
+      "sizeBytes": 38031580,
+      "sha256": "d3eb7afe2240c26728a1bb440502c5f18ac3883e932d202dd7f0c9bcbbce4c37"
+    }
+  ],
+  "remainingRequirementsForGameplay": [
+    "Install an Android OpenJDK runtime (JRE 8/17/21/25 arm64-v8a from AngelAuraMC/angelauramc-openjdk-build) providing libjli.so and libjvm.so.",
+    "Install Minecraft version client.jar, libraries, and asset index via the launcher or Mojang servers.",
+    "Wire Java/Kotlin JNI glue classes (com.oracle.dalvik.VMLauncher, net.kdt.pojavlaunch.utils.JREUtils, net.kdt.pojavlaunch.Logger, org.lwjgl.glfw.CallbackBridge) matching libpojavexec.so symbols to launch the JVM inside the Android Surface."
+  ]
+}

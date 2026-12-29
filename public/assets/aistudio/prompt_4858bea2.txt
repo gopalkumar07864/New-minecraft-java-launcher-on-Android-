@@ -1,0 +1,265 @@
+GOPAL GAME'S – UNIVERSAL ANDROID JAVA RUNTIME SYSTEM
+
+PROJECT OBJECTIVE
+
+Upgrade the existing GOPAL GAME'S Minecraft Java Edition Android launcher with an automatic, persistent Java Runtime installation system.
+
+Device targets:
+
+- 32-bit ARM Android: armeabi-v7a
+- 64-bit ARM Android: arm64-v8a
+
+Runtime delivery:
+
+- Download the correct runtime only once.
+- Extract and install it into persistent application-private storage.
+- Reuse the installed runtime for subsequent game launches.
+- Never download an already installed and verified runtime again.
+
+IMPORTANT:
+Do not create a new project.
+Preserve all existing UI, branding, navigation, Minecraft installation functionality and working features.
+
+PHASE 1 – INSPECT EXISTING CODE
+
+Inspect:
+
+- Existing Java runtime implementation.
+- Minecraft launch engine.
+- Native libraries.
+- Existing download manager.
+- Runtime paths.
+- Gradle configuration.
+- AndroidManifest.xml.
+- CPU architecture detection.
+- Existing JRE-related error handling.
+
+Identify the exact reason for the current "JRE package needed" error.
+
+Do not replace working components unnecessarily.
+
+PHASE 2 – DEVICE ARCHITECTURE DETECTION
+
+Implement reliable architecture detection.
+
+Support:
+
+- arm64-v8a
+- armeabi-v7a
+
+Use Android Build.SUPPORTED_ABIS and verify runtime compatibility.
+
+Do not assume a 64-bit CPU always means a 64-bit Android operating system.
+
+Select the correct runtime package for the actual process/device ABI.
+
+Do not install incompatible native libraries.
+
+If a runtime is unavailable for an architecture, show an accurate unsupported message.
+
+PHASE 3 – JAVA RUNTIME VERSION MANAGEMENT
+
+Implement automatic Java selection.
+
+Target:
+
+- Java 8 for compatible older Minecraft versions.
+- Java 17 for Minecraft versions requiring Java 17.
+- Java 21 for Minecraft versions requiring Java 21.
+
+Use official Minecraft version metadata to determine the required Java version whenever available.
+
+Create a runtime compatibility matrix containing:
+
+- Minecraft version range.
+- Required Java version.
+- Supported device ABI.
+- Runtime download URL.
+- Runtime package version.
+- SHA-256 checksum.
+- Runtime installation directory.
+
+Only publish compatibility entries for runtime packages that actually exist and have been tested.
+
+Do not assume every Java version has a compatible 32-bit Android build.
+
+PHASE 4 – TRUSTED RUNTIME DOWNLOAD SYSTEM
+
+Study legitimate Android OpenJDK runtime implementations and the Amethyst-Android project.
+
+Reference:
+https://github.com/AngelAuraMC/Amethyst-Android
+
+Use trusted, maintained, Android-compatible runtime distributions.
+
+Requirements:
+
+- HTTPS downloads.
+- Verified download sources.
+- SHA-256 integrity verification.
+- Download retry.
+- Resume support where available.
+- Accurate download progress.
+- Insufficient storage detection.
+- Incomplete file cleanup.
+- Runtime package version validation.
+
+Never download desktop Windows, Linux or Oracle JDK packages for Android.
+
+Never use fake or placeholder JRE files.
+
+PHASE 5 – PERMANENT RUNTIME INSTALLATION
+
+Store extracted runtimes in an application-private persistent directory, for example:
+
+filesDir/java-runtimes/
+
+Organize by Java version and architecture:
+
+java-runtimes/
+java8/
+java17/
+java21/
+
+Use an appropriate directory structure for each runtime.
+
+Requirements:
+
+- Extract runtime safely.
+- Prevent ZIP path traversal.
+- Verify required executable files.
+- Verify native library availability.
+- Apply executable permissions where supported.
+- Verify Java runtime version.
+- Save installation metadata.
+- Save runtime integrity information.
+
+Do not store runtimes in cacheDir because Android may clear cache files.
+
+Runtime should remain installed across normal app restarts and app updates.
+
+Explain that uninstalling the application removes its private runtime data.
+
+PHASE 6 – DOWNLOAD ONLY ONCE
+
+Before every runtime download:
+
+1. Check whether the correct runtime is installed.
+2. Verify architecture.
+3. Verify Java version.
+4. Verify required runtime files.
+5. Verify installation metadata.
+6. Reuse the runtime if valid.
+7. Repair or download again only if corrupted or missing.
+
+Never repeatedly download the same valid runtime.
+
+Maintain a local runtime registry.
+
+PHASE 7 – AUTOMATIC MINECRAFT LAUNCH
+
+Before launching Minecraft:
+
+1. Detect selected Minecraft version.
+2. Determine its required Java version.
+3. Detect the device architecture.
+4. Find the matching installed runtime.
+5. Verify the Java executable.
+6. Configure the correct environment.
+7. Load the required native libraries.
+8. Construct the correct Minecraft classpath.
+9. Apply the correct launch arguments.
+10. Start the existing Minecraft launch engine.
+
+Do not attempt to run a JAR directly through Android's default Java environment.
+
+Integrate with the existing Android-compatible Minecraft runtime and renderer.
+
+PHASE 8 – RUNTIME MANAGER UI
+
+Preserve the current GOPAL GAME'S dark and neon-green theme.
+
+Create a Runtime Manager screen with:
+
+- Detected architecture.
+- Installed Java versions.
+- Recommended runtime.
+- Download runtime button.
+- Installation progress.
+- Runtime verification status.
+- Repair runtime.
+- Remove runtime.
+- Runtime storage usage.
+- Supported Minecraft versions.
+
+Show accurate messages:
+
+"Runtime installed"
+"Runtime verification failed"
+"Runtime download required"
+"Architecture unsupported"
+"Insufficient storage"
+
+Never show fake success notifications.
+
+PHASE 9 – STORAGE AND SECURITY
+
+- Use application-private storage.
+- Do not request unnecessary broad storage permissions.
+- Do not expose runtime files publicly.
+- Validate downloaded archive contents.
+- Verify checksums.
+- Prevent archive path traversal.
+- Do not embed private API credentials.
+- Keep runtime management separate from Minecraft game data.
+- Preserve existing user worlds and configurations.
+
+PHASE 10 – TESTING
+
+Test the following:
+
+1. First runtime installation.
+2. Runtime reuse after closing and reopening the app.
+3. Runtime reuse after device restart.
+4. Runtime integrity verification.
+5. Runtime repair.
+6. Runtime selection for Java 8.
+7. Runtime selection for Java 17.
+8. Runtime selection for Java 21.
+9. ARM64 runtime installation.
+10. ARMv7 runtime installation, if supported.
+11. Missing runtime recovery.
+12. Incompatible architecture detection.
+13. Actual Minecraft launch on supported devices.
+
+Do not claim 32-bit compatibility unless the actual runtime, renderer, native libraries and Minecraft launch process work on a 32-bit Android device.
+
+PHASE 11 – FINAL BUILD
+
+After implementation:
+
+- Build the existing Android project.
+- Resolve compilation errors.
+- Verify runtime package inclusion and download URLs.
+- Test the runtime manager.
+- Test actual Minecraft launch.
+- Build a new debug APK.
+- Build release APK if signing configuration is available.
+
+Report:
+
+1. Root cause of JRE package needed error.
+2. Supported Java versions.
+3. Supported Android architectures.
+4. Runtime package sizes.
+5. Runtime installation locations.
+6. First-download behavior.
+7. Runtime reuse test results.
+8. Minecraft versions actually launched.
+9. APK build output path.
+
+FINAL REQUIREMENT:
+
+GOPAL GAME'S must automatically download the correct Android-compatible Java runtime once, install it permanently in application-private storage, verify it, and reuse it for all subsequent compatible Minecraft launches.
+
+Do not merely create UI screens or simulated installation logic. Implement the actual runtime system and test it.

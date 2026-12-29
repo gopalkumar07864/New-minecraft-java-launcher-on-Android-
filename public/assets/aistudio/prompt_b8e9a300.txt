@@ -1,0 +1,130 @@
+CRITICAL BUG FIX – GOPAL GAME'S MINECRAFT RENDERING ENGINE INTEGRATION
+
+The current GOPAL GAME'S launcher displays the following message:
+
+"GOPAL GAME'S Input & Surface Host"
+
+"Event dispatched: KEY_W (W)"
+
+"Connect upstream JRE-21 + LWJGL surface to render world"
+
+The custom gameplay control overlay appears, but the actual Minecraft rendering and input integration is incomplete or not correctly connected.
+
+I want you to FIX THE ACTUAL ROOT CAUSE.
+
+IMPORTANT:
+Do not simply remove this error message.
+Do not replace the screen with a fake Minecraft background.
+Do not simulate Minecraft gameplay.
+Do not create another UI mockup.
+
+1. Inspect the existing game launch pipeline
+
+Inspect:
+
+- Minecraft launch process.
+- Java 21 runtime configuration.
+- LWJGL initialization.
+- OpenGL ES context creation.
+- Android SurfaceView or GLSurfaceView integration.
+- EGL surface lifecycle.
+- Renderer initialization.
+- Minecraft game thread.
+- Input event forwarding.
+- Native library loading.
+- Game window initialization.
+
+Identify exactly why the actual Minecraft game world is not rendering.
+
+2. Integrate the actual LWJGL rendering surface
+
+Use the existing compatible Minecraft Android runtime and renderer implementation.
+
+If using an upstream PojavLauncher/Amethyst-compatible rendering architecture, study its actual implementation and integrate the required components correctly.
+
+Requirements:
+
+- Create the correct Android rendering surface.
+- Initialize the appropriate EGL/OpenGL ES context.
+- Connect the LWJGL window implementation to the Android surface.
+- Ensure the Minecraft rendering thread uses the correct context.
+- Handle surface creation, resizing, pause and resume.
+- Handle Android activity lifecycle correctly.
+- Prevent rendering thread crashes.
+- Maintain compatibility with the selected renderer.
+
+Do not invent an unsupported LWJGL surface integration.
+
+3. Connect the actual Minecraft game process
+
+Ensure that:
+
+- Correct Java executable is used.
+- Minecraft main class is launched.
+- Required libraries are loaded.
+- Correct classpath is generated.
+- Native libraries are available.
+- Java environment variables are configured.
+- Minecraft launch arguments are correct.
+- Renderer initialization succeeds.
+
+Use actual Minecraft logs to identify failures.
+
+4. Fix keyboard and touchscreen input
+
+Connect existing controls to actual Minecraft input APIs.
+
+Implement:
+
+- W/A/S/D movement.
+- Jump.
+- Sneak.
+- Attack.
+- Use/interact.
+- Inventory.
+- Mouse movement.
+- Camera rotation.
+- Keyboard key-up and key-down events.
+
+Ensure touch controls send real input events to the Minecraft game window.
+
+Do not merely display "Event dispatched" messages.
+
+5. Remove the diagnostic placeholder
+
+The message:
+
+"Connect upstream JRE-21 + LWJGL surface to render world"
+
+must not appear in normal gameplay after the real rendering integration works.
+
+Keep useful diagnostic logging in developer mode.
+
+Never hide actual renderer errors.
+
+6. Testing
+
+Test on a real Android device:
+
+1. Launch Minecraft.
+2. Verify that the actual Minecraft main menu appears.
+3. Open a single-player world.
+4. Verify actual world rendering.
+5. Test WASD controls.
+6. Test camera rotation.
+7. Test jumping and attacking.
+8. Test inventory.
+9. Test pause and resume.
+10. Test switching between foreground and background.
+
+Capture real logs and fix all critical errors.
+
+7. Final requirement
+
+Preserve GOPAL GAME'S branding, existing UI, runtime manager and download functionality.
+
+Do not create a fake gameplay scene.
+
+Make the existing Minecraft Java runtime, LWJGL renderer, Android rendering surface and touch input system work together.
+
+Build a new APK only after verifying actual Minecraft gameplay.
